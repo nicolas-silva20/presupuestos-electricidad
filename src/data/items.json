@@ -1,0 +1,190 @@
+[
+  {
+    "category": "GENERALES",
+    "items": [
+      { "label": "Visita: Desplazamiento, Inspección Ocular, Evaluación, Diagnóstico, Asesoramiento y Presupuesto", "price": 47998 },
+      { "label": "Urgencia: Lunes a Sábado a partir 20:00 hs / Domingo y Feriado (mínimo)", "price": 115071 },
+      { "label": "Unidad básica de cotización (1 boca completa)", "price": 95829 },
+      { "label": "Service - Instalación (mínimo)", "price": 95829 },
+      { "label": "Hora de Trabajo (mínimo)", "price": 47998 },
+      { "label": "Hora de Trabajo (promedio)", "price": 47998 }
+    ]
+  },
+  {
+    "category": "CANALIZACIÓN DE CAÑERÍA EN LOSA ($ x boca)",
+    "items": [
+      { "label": "Canalización de cañería en losa con caño metálico - PVC", "price": 48514 },
+      { "label": "Canalización de cañería en loseta con caño metálico - PVC", "price": 50939 }
+    ]
+  },
+  {
+    "category": "AMURADO DE CAÑERÍA EN MAMPOSTERÍA",
+    "items": [
+      { "label": "Amurado de cañería en mampostería de ladrillo común ($ x boca)", "price": 55133 },
+      { "label": "Amurado de cañería en mampostería en construcción en seco ($ x boca)", "price": 53823 }
+    ]
+  },
+  {
+    "category": "AMURADO DE CAÑERÍA A LA VISTA ($ x boca)",
+    "items": [
+      { "label": "Amurado de cañería a la vista en Metal, PVC o Cablecanal (14x30)", "price": 44066 }
+    ]
+  },
+  {
+    "category": "PASE DE VIGA Y/O COLUMNA ($ x boca)",
+    "items": [
+      { "label": "Pase de cañería en viga y/o columna (por boca)", "price": 51169 }
+    ]
+  },
+  {
+    "category": "CABLE SUBTERRÁNEO ($ x boca)",
+    "items": [
+      { "label": "Tendido de cable subterráneo por Tierra (1 boca cada 1m)", "price": 47954 },
+      { "label": "Tendido de cable subterráneo por Piso (1 boca cada 1m)", "price": 51169 },
+      { "label": "Tendido de cable subterráneo - Adicional por caja de paso - Tierra", "price": 52662 },
+      { "label": "Tendido de cable subterráneo - Adicional por caja de paso - Piso", "price": 56234 }
+    ]
+  },
+  {
+    "category": "CABLEADO ($ x boca)",
+    "items": [
+      { "label": "Cableado en obra nueva - Opción 1: Canalización a cargo del electricista", "price": 23579 },
+      { "label": "Cableado en obra nueva - Opción 2: Canalización a cargo de otro profesional", "price": 32831 },
+      { "label": "Recableado completo con instalación de artefactos", "price": 49233 },
+      { "label": "Recableado completo sin instalación de artefactos", "price": 32831 }
+    ]
+  },
+  {
+    "category": "CONEXIÓN DE PUNTOS Y TOMAS ($ x boca)",
+    "items": [
+      { "label": "Conexión de punto simple, toma simple o portalámpara", "price": 17113 },
+      { "label": "Conexión de toma doble", "price": 21675 },
+      { "label": "Conexión de punto combinación", "price": 18419 }
+    ]
+  },
+  {
+    "category": "TABLEROS ($ x ud.)",
+    "items": [
+      { "label": "Tablero Principal Monofásico con 1 ID, 1 TM y PAT", "price": 283086 },
+      { "label": "Tablero Principal Monofásico - Solo PAT", "price": 143689 },
+      { "label": "Tablero Principal Trifásico con 1 ID, 1 TM y PAT", "price": 383351 },
+      { "label": "Tablero Trifásico - Módulo bipolar adicional (ID o ITM)", "price": 69601 },
+      { "label": "Tablero Trifásico - ID tetrapolar", "price": 119824 },
+      { "label": "Tablero Trifásico - ITM tetrapolar", "price": 119824 },
+      { "label": "Tablero Trifásico - ITM tripolar", "price": 101088 },
+      { "label": "Tablero Seccional hasta 8 polos", "price": 201195 },
+      { "label": "Tablero Seccional de 8 a 36 polos", "price": 804881 },
+      { "label": "Tablero Seccional de 36 a 54 polos", "price": 1207266 },
+      { "label": "Tablero especial (precio a criterio del instalador)", "price": 0 }
+    ]
+  },
+  {
+    "category": "ARTEFACTOS DE ILUMINACIÓN Y OTROS ($ x ud.)",
+    "items": [
+      { "label": "Instalación de artefacto aplique simple", "price": 26261 },
+      { "label": "Instalación de Spot LED (por unidad)", "price": 26261 },
+      { "label": "Instalación de artefacto colgante liviano - 3 luces, 1 efecto", "price": 52524 },
+      { "label": "Instalación de artefacto colgante liviano - 5 luces, 1 efecto", "price": 69581 },
+      { "label": "Instalación de artefacto colgante - Adicional por efecto", "price": 17113 },
+      { "label": "Instalación de artefacto colgante pesado (mínimo)", "price": 91894 },
+      { "label": "Instalación de equipo de tubo LED simple 7W a 36W", "price": 52524 },
+      { "label": "Instalación de equipo de tubo LED doble 7W a 36W", "price": 64657 },
+      { "label": "Instalación de equipo de tubo LED 45W", "price": 65682 },
+      { "label": "Instalación de equipo de tubo LED doble 45W", "price": 81506 },
+      { "label": "Instalación de ventilador de techo", "price": 95829 },
+      { "label": "Instalación de ventilador de techo con luminaria (1 efecto)", "price": 119824 }
+    ]
+  },
+  {
+    "category": "ACOMETIDA - AMURADO Y CONEXIÓN ($ x ud.)",
+    "items": [
+      { "label": "Acometida en pilar/muro existente - Gabinete 1 Medidor Monofásico", "price": 201195 },
+      { "label": "Acometida en pilar/muro existente - Gabinete 2 Medidores Monofásicos", "price": 287531 },
+      { "label": "Acometida en pilar/muro existente - Gabinete 3 Medidores Monofásicos", "price": 670783 },
+      { "label": "Acometida en pilar/muro existente - Gabinete 4 Medidores Monofásicos", "price": 766600 },
+      { "label": "Acometida - PAT de Servicio (jabalina + caja de inspección)", "price": 143689 },
+      { "label": "Acometida - Pilar completo (Gabinete, TP, Caño y PAT)", "price": 790507 },
+      { "label": "Acometida - Caño de acometida (amurado y conexión)", "price": 201195 },
+      { "label": "Acometida - Caja de Toma (Fusilera NH 00)", "price": 287531 },
+      { "label": "Acometida - Agregado de gabinete de medidor + TP", "price": 287531 }
+    ]
+  },
+  {
+    "category": "BANDEJAS PORTACABLES ($ x metro)",
+    "items": [
+      { "label": "Bandeja portacables hasta 150mm - Metro lineal H<3m", "price": 11634 },
+      { "label": "Bandeja portacables hasta 150mm - Metro lineal H>3m", "price": 14552 },
+      { "label": "Bandeja portacables hasta 150mm - Por accesorio (Curva plana, Unión T) H<3m", "price": 15534 },
+      { "label": "Bandeja portacables hasta 150mm - Por accesorio (Curva plana, Unión T) H>3m", "price": 18376 },
+      { "label": "Bandeja portacables hasta 150mm - Otros accesorios H<3m", "price": 7772 },
+      { "label": "Bandeja portacables hasta 150mm - Otros accesorios H>3m", "price": 22328 },
+      { "label": "Bandeja portacables 200/300mm - Metro lineal H<3m", "price": 17440 },
+      { "label": "Bandeja portacables 200/300mm - Metro lineal H>3m", "price": 14934 },
+      { "label": "Bandeja portacables 200/300mm - Por accesorio (Curva plana, Unión T) H<3m", "price": 23292 },
+      { "label": "Bandeja portacables 200/300mm - Por accesorio (Curva plana, Unión T) H>3m", "price": 22491 },
+      { "label": "Bandeja portacables 200/300mm - Otros accesorios H<3m", "price": 11634 },
+      { "label": "Bandeja portacables 200/300mm - Otros accesorios H>3m", "price": 30000 },
+      { "label": "Bandeja portacables 450/600mm - Metro lineal H<3m", "price": 23843 },
+      { "label": "Bandeja portacables 450/600mm - Metro lineal H>3m", "price": 20837 },
+      { "label": "Bandeja portacables 450/600mm - Por accesorio (Curva plana, Unión T) H<3m", "price": 34842 },
+      { "label": "Bandeja portacables 450/600mm - Por accesorio (Curva plana, Unión T) H>3m", "price": 31139 },
+      { "label": "Bandeja portacables 450/600mm - Otros accesorios H<3m", "price": 15153 },
+      { "label": "Bandeja portacables 450/600mm - Otros accesorios H>3m", "price": 41553 }
+    ]
+  },
+  {
+    "category": "AUTOMATISMOS ($ x ud.)",
+    "items": [
+      { "label": "Instalación de contactor", "price": 119824 },
+      { "label": "Instalación de sensor (agregar costo de cableado por separado)", "price": 105413 }
+    ]
+  },
+  {
+    "category": "PRESUPUESTO DE INSTALACIÓN FOTOVOLTAICA",
+    "items": [
+      { "label": "Montaje de paneles solares - hasta 14 unidades (precio por unidad)", "price": 69000 },
+      { "label": "Montaje de paneles solares - 15 unidades o más (precio por unidad)", "price": 54000 },
+      { "label": "Instalación domiciliaria - Cañería de conducción hasta 21 mts (7 caños Daisa) por string, hasta 2 strings por inversor", "price": 450000 },
+      { "label": "Instalación domiciliaria - Adicional por metro de cañería de conducción superior a 21 mts", "price": 17000 },
+      { "label": "Instalación industrial - Bandeja de conducción hasta 40 mts (13 bandejas)", "price": 860500 },
+      { "label": "Instalación industrial - Adicional por metro de conducción superior a 40 mts", "price": 19000 },
+      { "label": "Instalación de módulo de medición (Meter)", "price": 105000 },
+      { "label": "Instalación de puesta a tierra fotovoltaica", "price": 119000 },
+      { "label": "Instalación de subestructura (precio a criterio según obra)", "price": 0 },
+      { "label": "Desplazamiento - Radio mayor a 25 km del Gran Mendoza, hasta 120 km (adicional por km recorrido)", "price": 45000 },
+      { "label": "Desplazamiento - Adicional por cada 100 km superiores a 120 km", "price": 25000 }
+    ]
+  },
+  {
+    "category": "JORNALES — Mano de Obra contratada por 8 hs de labor",
+    "items": [
+      { "label": "Jornal - Oficial Especializado (8 hs de labor)", "price": 43760 },
+      { "label": "Jornal - Oficial Electricista (8 hs de labor)", "price": 37432 },
+      { "label": "Jornal - Medio Oficial Electricista (8 hs de labor)", "price": 34592 },
+      { "label": "Jornal - Ayudante (8 hs de labor)", "price": 31840 }
+    ]
+  },
+  {
+    "category": "CERTIFICADOS DE MEDICIONES DE TESTER DE INSTALACIÓN MULTIFUNCIÓN ($ x ud.)",
+    "items": [
+      { "label": "Certificado T1 - Residencial / Comercial Monofásico", "price": 367992 },
+      { "label": "Certificado T1 - Residencial Trifásico", "price": 551988 },
+      { "label": "Certificado T1 - Comercial Trifásico", "price": 551988 },
+      { "label": "Certificado T2 - Según Potencia instalada", "price": 28820 },
+      { "label": "Certificado T3 - Según Potencia instalada", "price": 28820 }
+    ]
+  },
+  {
+    "category": "PROTOCOLO PUESTA A TIERRA (SRT900/15) ($ x ud.)",
+    "items": [
+      { "label": "Protocolo puesta a tierra (SRT900/15) - Residencial / Comercial", "price": 588787 },
+      { "label": "Protocolo puesta a tierra (SRT900/15) - Industrial", "price": 588787 }
+    ]
+  },
+  {
+    "category": "GRUPOS ELECTRÓGENOS MONOFÁSICOS",
+    "items": [
+      { "label": "Instalación eléctrica para Grupo Electrógeno Monofásico hasta 3,5kVA", "price": 239614 }
+    ]
+  }
+]
